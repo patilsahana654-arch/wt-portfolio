@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,24 +14,235 @@
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="index.html">Sahana Patil</a>
       <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-      <ul class="menu" id="menu"><li><a class="top"href="index.html" data-p="home">Home</a></li><li><a class="top"href="software-engineering.html" data-p="software-engineering">Software Eng.</a></li><li><a class="top"href="about-me.html" data-p="about-me">About Me</a></li><li><a class="top"href="education.html" data-p="education">Education</a></li><li class="has-sub"><a class="top"href="learning.html" data-p="learning">Learning</a><button class="caret" aria-label="Show Learning pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="learning/html-and-css.html" data-p="learning/html-and-css">HTML & CSS</a></li><li><a href="learning/javascript.html" data-p="learning/javascript">JavaScript</a></li><li><a href="learning/node-express.html" data-p="learning/node-express">Node & Express</a></li><li><a href="learning/react.html" data-p="learning/react">React</a></li></ul></li><li class="has-sub"><a class="top"href="assignments.html" data-p="assignments">Assignments</a><button class="caret" aria-label="Show Assignments pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="assignments/evaluation1.html" data-p="assignments/evaluation1">Evaluation 1</a></li><li><a href="assignments/evaluation2.html" data-p="assignments/evaluation2">Evaluation 2</a></li><li><a href="assignments/evaluation3.html" data-p="assignments/evaluation3">Evaluation 3</a></li><li><a href="assignments/evaluation4.html" data-p="assignments/evaluation4">Evaluation 4</a></li></ul></li><li><a class="top"href="skills.html" data-p="skills">Skills</a></li><li class="has-sub"><a class="top"href="projects.html" data-p="projects">Projects</a><button class="caret" aria-label="Show Projects pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="projects/banker.html" data-p="projects/banker">Banker's Algorithm Simulator</a></li><li><a href="projects/krishi-mitra.html" data-p="projects/krishi-mitra">Krishi Mitra</a></li><li><a href="projects/nextjs-supabase-auth.html" data-p="projects/nextjs-supabase-auth">Next.js & Supabase Auth</a></li><li><a href="projects/selenium-testing.html" data-p="projects/selenium-testing">Selenium Automation Testing</a></li></ul></li><li><a class="top active"href="learning-journey.html" data-p="learning-journey" aria-current="page">Journey</a></li><li><a class="top"href="certifications.html" data-p="certifications">Certifications</a></li><li><a class="top"href="contact.html" data-p="contact">Contact</a></li></ul>
+
+      <ul class="menu" id="menu">
+        <li><a class="top" href="index.html" data-p="home">Home</a></li>
+        <li><a class="top" href="software-engineering.html" data-p="software-engineering">Software Eng.</a></li>
+        <li><a class="top" href="about-me.html" data-p="about-me">About Me</a></li>
+        <li><a class="top" href="education.html" data-p="education">Education</a></li>
+
+        <li class="has-sub">
+          <a class="top" href="learning.html" data-p="learning">Learning</a>
+          <button class="caret" aria-label="Show Learning pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="learning/html-and-css.html" data-p="learning/html-and-css">HTML & CSS</a></li>
+            <li><a href="learning/javascript.html" data-p="learning/javascript">JavaScript</a></li>
+            <li><a href="learning/node-express.html" data-p="learning/node-express">Node & Express</a></li>
+            <li><a href="learning/react.html" data-p="learning/react">React</a></li>
+          </ul>
+        </li>
+
+        <li class="has-sub">
+          <a class="top" href="assignments.html" data-p="assignments">Assignments</a>
+          <button class="caret" aria-label="Show Assignments pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="assignments/evaluation1.html" data-p="assignments/evaluation1">Evaluation 1</a></li>
+            <li><a href="assignments/evaluation2.html" data-p="assignments/evaluation2">Evaluation 2</a></li>
+            <li><a href="assignments/evaluation3.html" data-p="assignments/evaluation3">Evaluation 3</a></li>
+            <li><a href="assignments/evaluation4.html" data-p="assignments/evaluation4">Evaluation 4</a></li>
+          </ul>
+        </li>
+
+        <li><a class="top" href="skills.html" data-p="skills">Skills</a></li>
+
+        <li class="has-sub">
+          <a class="top" href="projects.html" data-p="projects">Projects</a>
+          <button class="caret" aria-label="Show Projects pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="projects/banker.html" data-p="projects/banker">Banker's Algorithm Simulator</a></li>
+            <li><a href="projects/krishi-mitra.html" data-p="projects/krishi-mitra">Krishi Mitra</a></li>
+            <li><a href="projects/nextjs-supabase-auth.html" data-p="projects/nextjs-supabase-auth">Next.js & Supabase Auth</a></li>
+            <li><a href="projects/selenium-testing.html" data-p="projects/selenium-testing">Selenium Automation Testing</a></li>
+          </ul>
+        </li>
+
+        <li><a class="top active" href="learning-journey.html" data-p="learning-journey" aria-current="page">Journey</a></li>
+        <li><a class="top" href="certifications.html" data-p="certifications">Certifications</a></li>
+        <li><a class="top" href="contact.html" data-p="contact">Contact</a></li>
+      </ul>
     </nav>
   </div>
 </header>
 
-<main><div class="wrap" id="view"><div class="page"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span aria-current="page">Learning Journey</span></nav><span class="eyebrow">Journey</span><h1>Learning Journey</h1><p class="lead">A student's roadmap so far, from fundamentals to hands-on projects. This is a learning path, not employment experience.</p><div class="timeline"><div class="glass step lift"><span class="num">STEP 1</span><h3>Programming fundamentals</h3><p>Building a base in programming and problem-solving, including Python and JavaScript.</p></div><div class="glass step lift"><span class="num">STEP 2</span><h3>Web development learning</h3><p>Learning HTML, CSS and JavaScript, then moving on to Next.js and Supabase.</p></div><div class="glass step lift"><span class="num">STEP 3</span><h3>Algorithm and data structure concepts</h3><p>Developing logical thinking and an understanding of how algorithms work.</p></div><div class="glass step lift"><span class="num">STEP 4</span><h3>Operating Systems concepts</h3><p>Studying resource allocation, process management and deadlock avoidance.</p></div><div class="glass step lift"><span class="num">STEP 5</span><h3>Software development projects</h3><p>Turning coursework into working projects, from simulators to web applications.</p></div><div class="glass step lift"><span class="num">STEP 6</span><h3>Testing and automation</h3><p>Exploring test design and automated browser testing with Selenium.</p></div><div class="glass step lift"><span class="num">STEP 7</span><h3>Development tools and platforms</h3><p>Learning to manage and share work with Git and GitHub.</p></div></div></div></div></main>
+<main>
+<div class="wrap" id="view">
+<div class="page">
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="sep">/</span>
+  <span aria-current="page">Learning Journey</span>
+</nav>
+
+<span class="eyebrow">My Progress</span>
+<h1>Learning Journey</h1>
+
+<p class="lead">
+  My journey as a Computer Science student, exploring programming,
+  web development and software technologies through academics,
+  practical learning and project development.
+</p>
+
+<section class="blk glass">
+  <h3>About My Journey</h3>
+  <p>
+    My learning journey is built around curiosity, continuous practice
+    and the desire to understand how technology works. Starting with
+    programming fundamentals, I gradually explored different areas
+    of computer science and applied my knowledge through academic
+    assignments and practical projects.
+  </p>
+  <p>
+    Each stage has helped me develop technical knowledge,
+    improve logical thinking and become more confident
+    in solving programming problems.
+  </p>
+</section>
+
+<h2>My Learning Roadmap</h2>
+
+<div class="timeline">
+
+  <div class="glass step lift">
+    <span class="num">STEP 01 &middot; Foundations</span>
+    <h3>Programming Fundamentals</h3>
+    <p>
+      Started building a foundation in programming by understanding
+      basic concepts such as variables, data types, operators,
+      conditional statements, loops and functions.
+    </p>
+    <p><strong>Learning focus:</strong> Python, C and programming logic.</p>
+    <p><strong>Outcome:</strong> Developed an understanding of how to write programs and approach basic computational problems.</p>
+  </div>
+
+  <div class="glass step lift">
+    <span class="num">STEP 02 &middot; Web Technologies</span>
+    <h3>Web Development Learning</h3>
+    <p>
+      Explored the fundamentals of web development and learned
+      how websites are structured, styled and made interactive.
+      Progressed towards understanding frontend and backend technologies.
+    </p>
+    <p><strong>Learning focus:</strong> HTML, CSS, JavaScript, React, Node.js and Next.js.</p>
+    <p><strong>Outcome:</strong> Gained practical experience in developing web pages and applications.</p>
+  </div>
+
+  <div class="glass step lift">
+    <span class="num">STEP 03 &middot; Problem Solving</span>
+    <h3>Data Structures and Algorithms</h3>
+    <p>
+      Studied different data structures and algorithms to understand
+      how data can be organized, processed and retrieved efficiently.
+    </p>
+    <p><strong>Learning focus:</strong> Arrays, linked lists, stacks, queues, trees, graphs, searching and sorting algorithms.</p>
+    <p><strong>Outcome:</strong> Improved algorithmic thinking and understanding of problem-solving techniques.</p>
+  </div>
+
+  <div class="glass step lift">
+    <span class="num">STEP 04 &middot; Operating Systems</span>
+    <h3>Operating Systems Concepts</h3>
+    <p>
+      Explored how operating systems manage processes,
+      memory and system resources. Studied resource allocation
+      and techniques used to avoid deadlocks.
+    </p>
+    <p><strong>Learning focus:</strong> Process management, resource allocation and Banker's Algorithm.</p>
+    <p><strong>Outcome:</strong> Applied operating system concepts through a Banker's Algorithm simulation project.</p>
+  </div>
+
+  <div class="glass step lift">
+    <span class="num">STEP 05 &middot; Practical Development</span>
+    <h3>Software Development Projects</h3>
+    <p>
+      Started applying theoretical knowledge to practical projects.
+      Worked on developing applications that involve programming,
+      data management and web technologies.
+    </p>
+    <p><strong>Learning focus:</strong> Application development, database integration and project implementation.</p>
+    <p><strong>Outcome:</strong> Improved my ability to convert ideas and requirements into working solutions.</p>
+  </div>
+
+  <div class="glass step lift">
+    <span class="num">STEP 06 &middot; Quality Assurance</span>
+    <h3>Testing and Automation</h3>
+    <p>
+      Explored the importance of software testing in identifying
+      errors and ensuring that applications behave as expected.
+    </p>
+    <p><strong>Learning focus:</strong> Test cases, functional testing and Selenium automation.</p>
+    <p><strong>Outcome:</strong> Developed an understanding of testing processes and browser automation.</p>
+  </div>
+
+  <div class="glass step lift">
+    <span class="num">STEP 07 &middot; Development Tools</span>
+    <h3>Tools and Platforms</h3>
+    <p>
+      Learned to use development tools and platforms to write,
+      organize, manage and share programming projects.
+    </p>
+    <p><strong>Learning focus:</strong> Visual Studio Code, Git and GitHub.</p>
+    <p><strong>Outcome:</strong> Gained familiarity with development environments and version control.</p>
+  </div>
+
+</div>
+
+<section class="blk glass">
+  <h3>Key Takeaways</h3>
+  <ul>
+    <li>Developed stronger programming and logical thinking skills.</li>
+    <li>Learned to approach problems using structured methods.</li>
+    <li>Gained practical exposure to different technologies.</li>
+    <li>Improved debugging and independent learning abilities.</li>
+    <li>Understood the importance of teamwork and project development.</li>
+  </ul>
+</section>
+
+<section class="blk glass">
+  <h3>What's Next?</h3>
+  <p>
+    My journey of learning continues. I aim to strengthen my
+    programming fundamentals, explore advanced development
+    technologies, improve my problem-solving skills and build
+    more practical projects. My goal is to keep learning and
+    grow into a capable software developer.
+  </p>
+</section>
+
+</div>
+</div>
+</main>
 
 <footer>
   <div class="wrap">
     <strong>Sahana Patil</strong>
     <p>Learning, building and solving problems with code.</p>
-    <ul class="foot-links"><li><a href="index.html">Home</a></li><li><a href="software-engineering.html">Software Eng.</a></li><li><a href="about-me.html">About Me</a></li><li><a href="education.html">Education</a></li><li><a href="learning.html">Learning</a></li><li><a href="assignments.html">Assignments</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="learning-journey.html">Journey</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul>
-    <p><a class="btn btn-soft btn-sm" href="index.html">Back to Home</a></p>
-    <p style="margin-top:14px">&copy; <span id="yr">2026</span> Sahana Patil. All rights reserved.</p>
+
+    <ul class="foot-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="software-engineering.html">Software Eng.</a></li>
+      <li><a href="about-me.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="assignments.html">Assignments</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="learning-journey.html">Journey</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <p>
+      <a class="btn btn-soft btn-sm" href="index.html">Back to Home</a>
+    </p>
+
+    <p style="margin-top:14px">
+      &copy; <span id="yr">2026</span> Sahana Patil. All rights reserved.
+    </p>
   </div>
 </footer>
 
 <script src="js/config.js"></script>
 <script src="js/site.js"></script>
+
 </body>
 </html>
