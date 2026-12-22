@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,24 +14,484 @@
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="index.html">Sahana Patil</a>
       <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-      <ul class="menu" id="menu"><li><a class="top active"href="index.html" data-p="home" aria-current="page">Home</a></li><li><a class="top"href="software-engineering.html" data-p="software-engineering">Software Eng.</a></li><li><a class="top"href="about-me.html" data-p="about-me">About Me</a></li><li><a class="top"href="education.html" data-p="education">Education</a></li><li class="has-sub"><a class="top"href="learning.html" data-p="learning">Learning</a><button class="caret" aria-label="Show Learning pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="learning/html-and-css.html" data-p="learning/html-and-css">HTML & CSS</a></li><li><a href="learning/javascript.html" data-p="learning/javascript">JavaScript</a></li><li><a href="learning/node-express.html" data-p="learning/node-express">Node & Express</a></li><li><a href="learning/react.html" data-p="learning/react">React</a></li></ul></li><li class="has-sub"><a class="top"href="assignments.html" data-p="assignments">Assignments</a><button class="caret" aria-label="Show Assignments pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="assignments/evaluation1.html" data-p="assignments/evaluation1">Evaluation 1</a></li><li><a href="assignments/evaluation2.html" data-p="assignments/evaluation2">Evaluation 2</a></li><li><a href="assignments/evaluation3.html" data-p="assignments/evaluation3">Evaluation 3</a></li><li><a href="assignments/evaluation4.html" data-p="assignments/evaluation4">Evaluation 4</a></li></ul></li><li><a class="top"href="skills.html" data-p="skills">Skills</a></li><li class="has-sub"><a class="top"href="projects.html" data-p="projects">Projects</a><button class="caret" aria-label="Show Projects pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="projects/banker.html" data-p="projects/banker">Banker's Algorithm Simulator</a></li><li><a href="projects/krishi-mitra.html" data-p="projects/krishi-mitra">Krishi Mitra</a></li><li><a href="projects/nextjs-supabase-auth.html" data-p="projects/nextjs-supabase-auth">Next.js & Supabase Auth</a></li><li><a href="projects/selenium-testing.html" data-p="projects/selenium-testing">Selenium Automation Testing</a></li></ul></li><li><a class="top"href="learning-journey.html" data-p="learning-journey">Journey</a></li><li><a class="top"href="certifications.html" data-p="certifications">Certifications</a></li><li><a class="top"href="contact.html" data-p="contact">Contact</a></li></ul>
+      <ul class="menu" id="menu">
+        <li><a class="top active" href="index.html" data-p="home" aria-current="page">Home</a></li>
+        <li><a class="top" href="software-engineering.html" data-p="software-engineering">Software Eng.</a></li>
+        <li><a class="top" href="about-me.html" data-p="about-me">About Me</a></li>
+        <li><a class="top" href="education.html" data-p="education">Education</a></li>
+
+        <li class="has-sub">
+          <a class="top" href="learning.html" data-p="learning">Learning</a>
+          <button class="caret" aria-label="Show Learning pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="learning/html-and-css.html" data-p="learning/html-and-css">HTML & CSS</a></li>
+            <li><a href="learning/javascript.html" data-p="learning/javascript">JavaScript</a></li>
+            <li><a href="learning/node-express.html" data-p="learning/node-express">Node & Express</a></li>
+            <li><a href="learning/react.html" data-p="learning/react">React</a></li>
+          </ul>
+        </li>
+
+        <li class="has-sub">
+          <a class="top" href="assignments.html" data-p="assignments">Assignments</a>
+          <button class="caret" aria-label="Show Assignments pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="assignments/evaluation1.html" data-p="assignments/evaluation1">Evaluation 1</a></li>
+            <li><a href="assignments/evaluation2.html" data-p="assignments/evaluation2">Evaluation 2</a></li>
+            <li><a href="assignments/evaluation3.html" data-p="assignments/evaluation3">Evaluation 3</a></li>
+            <li><a href="assignments/evaluation4.html" data-p="assignments/evaluation4">Evaluation 4</a></li>
+          </ul>
+        </li>
+
+        <li><a class="top" href="skills.html" data-p="skills">Skills</a></li>
+
+        <li class="has-sub">
+          <a class="top" href="projects.html" data-p="projects">Projects</a>
+          <button class="caret" aria-label="Show Projects pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="projects/banker.html" data-p="projects/banker">Banker's Algorithm Simulator</a></li>
+            <li><a href="projects/krishi-mitra.html" data-p="projects/krishi-mitra">Krishi Mitra</a></li>
+            <li><a href="projects/nextjs-supabase-auth.html" data-p="projects/nextjs-supabase-auth">Next.js & Supabase Auth</a></li>
+            <li><a href="projects/selenium-testing.html" data-p="projects/selenium-testing">Selenium Automation Testing</a></li>
+          </ul>
+        </li>
+
+        <li><a class="top" href="learning-journey.html" data-p="learning-journey">Journey</a></li>
+        <li><a class="top" href="certifications.html" data-p="certifications">Certifications</a></li>
+        <li><a class="top" href="contact.html" data-p="contact">Contact</a></li>
+      </ul>
     </nav>
   </div>
 </header>
 
-<main><div class="wrap" id="view"><div class="page"><div class="hero"><div><span class="eyebrow">Computer Science Student &middot; Portfolio</span><h1>Hi, I'm <span>Sahana Patil</span>. I turn curiosity into working software.</h1><p class="tagline">Technology, development and problem-solving, learned one project at a time.</p><p class="intro">I'm a Computer Science student building practical skills in programming, web development, algorithms and software testing. This portfolio collects my projects, learning notes and academic work.</p><div class="actions"><a class="btn btn-primary" href="projects.html">Explore Projects</a><a class="btn btn-soft" href="contact.html">Contact Me</a></div></div><div class="glass orb-card"><div class="orb" aria-hidden="true">SP</div><h3>Computer Science Student</h3><p>Web development, Python and testing automation.</p><div class="tags"><span class="tag ">Next.js</span><span class="tag ">Supabase</span><span class="tag ">Selenium</span></div><p class="photo-note"><span class="ph">[Add profile photo URL in the settings block]</span></p></div></div><h2>Explore the portfolio</h2><p class="lead">Every page below opens as its own page.</p><div class="grid gauto"><a class="glass card lift" href="about-me.html"><h3>About Me</h3><p>My background, interests and learning goals.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="education.html"><h3>Education</h3><p>Institution, course and coursework.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="skills.html"><h3>Skills</h3><p>Languages, tools and core skills.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="projects.html"><h3>Projects</h3><p>Four projects, each with its own detail page.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="learning.html"><h3>Learning</h3><p>Notes on HTML &amp; CSS, JavaScript, Node &amp; Express and React.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="assignments.html"><h3>Assignments</h3><p>Four evaluation pages for academic work.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="learning-journey.html"><h3>Learning Journey</h3><p>A roadmap of how I've been learning.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="software-engineering.html"><h3>Software Engineering</h3><p>Coursework and software engineering documents.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="certifications.html"><h3>Certifications</h3><p>Certificates, workshops and achievements.</p><span class="go">Open page &rarr;</span></a><a class="glass card lift" href="contact.html"><h3>Contact</h3><p>Ways to get in touch.</p><span class="go">Open page &rarr;</span></a></div></div></div></main>
+<main>
+<div class="wrap" id="view">
+<div class="page">
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div>
+      <span class="eyebrow">Computer Science Student &middot; Portfolio</span>
+
+      <h1>Hi, I'm <span>Sahana Patil</span>. I turn curiosity into working software.</h1>
+
+      <p class="tagline">
+        Technology, development and problem-solving, learned one project at a time.
+      </p>
+
+      <p class="intro">
+        I'm a Computer Science student interested in exploring how technology
+        works and how software can solve real-world problems. My learning
+        journey includes programming, web development, data structures,
+        algorithms and software testing.
+      </p>
+
+      <p class="intro">
+        This portfolio brings together my academic work, practical projects,
+        technical skills and learning experiences. It reflects my progress
+        as I continue developing my understanding of computer science and
+        software development.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="projects.html">Explore Projects</a>
+        <a class="btn btn-soft" href="about-me.html">More About Me</a>
+      </div>
+    </div>
+
+    <div class="glass orb-card">
+      <div class="orb" aria-hidden="true">SP</div>
+      <h3>Computer Science Student</h3>
+      <p>Exploring programming, web development and software testing.</p>
+
+      <div class="tags">
+        <span class="tag">C++</span>
+        <span class="tag">Python</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">Selenium</span>
+      </div>
+
+      <p class="photo-note">
+        <span class="ph">[Add profile photo URL in the settings block]</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- INTRODUCTION -->
+  <section>
+    <h2>Welcome to my portfolio</h2>
+    <p class="lead">
+      A collection of what I learn, what I build and how I grow as a
+      Computer Science student.
+    </p>
+
+    <div class="glass blk">
+      <p>
+        I believe that learning technology becomes more meaningful when
+        theoretical concepts are connected with practical implementation.
+        Through coursework, assignments and projects, I explore different
+        areas of computing and understand how individual concepts work
+        together to create useful software.
+      </p>
+      <p>
+        From writing my first programs to developing web applications and
+        exploring algorithms, every experience contributes to my technical
+        knowledge and problem-solving abilities.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOCUS AREAS -->
+  <section>
+    <h2>My areas of focus</h2>
+    <p class="lead">
+      The technical areas I am exploring and developing through coursework
+      and practical experience.
+    </p>
+
+    <div class="grid gauto">
+
+      <article class="glass card lift">
+        <h3>Programming</h3>
+        <p>
+          Learning programming fundamentals, writing logical solutions
+          and improving problem-solving skills using languages such as
+          C, C++, Python and JavaScript.
+        </p>
+        <div class="tags">
+          <span class="tag">C++</span>
+          <span class="tag">Python</span>
+          <span class="tag">Logic Building</span>
+        </div>
+      </article>
+
+      <article class="glass card lift">
+        <h3>Web Development</h3>
+        <p>
+          Exploring frontend and backend development by creating
+          interactive interfaces and understanding how web applications
+          function.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+        </div>
+      </article>
+
+      <article class="glass card lift">
+        <h3>Data Structures & Algorithms</h3>
+        <p>
+          Understanding how data is organized and processed through
+          searching, sorting, trees, graphs and algorithmic techniques.
+        </p>
+        <div class="tags">
+          <span class="tag">DSA</span>
+          <span class="tag">Searching</span>
+          <span class="tag">Sorting</span>
+        </div>
+      </article>
+
+      <article class="glass card lift">
+        <h3>Software Testing</h3>
+        <p>
+          Learning software quality concepts, test case design and
+          browser automation to understand how applications can be
+          tested systematically.
+        </p>
+        <div class="tags">
+          <span class="tag">Testing</span>
+          <span class="tag">Selenium</span>
+          <span class="tag">Automation</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FEATURED WORK -->
+  <section>
+    <h2>Things I've worked on</h2>
+    <p class="lead">
+      A few projects that connect my technical learning with practical
+      implementation.
+    </p>
+
+    <div class="grid g2">
+
+      <article class="glass card lift">
+        <span class="eyebrow">Operating Systems</span>
+        <h3>Banker's Algorithm Simulator</h3>
+        <p>
+          An academic project based on resource allocation and deadlock
+          avoidance. It explores how system resources can be allocated
+          while maintaining a safe state.
+        </p>
+        <a class="go" href="projects/banker.html">View project &rarr;</a>
+      </article>
+
+      <article class="glass card lift">
+        <span class="eyebrow">Web Development</span>
+        <h3>Next.js & Supabase Authentication</h3>
+        <p>
+          A project exploring user authentication and the integration
+          of frontend application development with a backend service.
+        </p>
+        <a class="go" href="projects/nextjs-supabase-auth.html">View project &rarr;</a>
+      </article>
+
+      <article class="glass card lift">
+        <span class="eyebrow">Agricultural Technology</span>
+        <h3>Krishi Mitra</h3>
+        <p>
+          An academic project exploring the use of software and
+          technology in the agricultural domain.
+        </p>
+        <a class="go" href="projects/krishi-mitra.html">View project &rarr;</a>
+      </article>
+
+      <article class="glass card lift">
+        <span class="eyebrow">Software Testing</span>
+        <h3>Selenium Automation Testing</h3>
+        <p>
+          Practical work involving browser automation and the
+          fundamentals of software testing.
+        </p>
+        <a class="go" href="projects/selenium-testing.html">View project &rarr;</a>
+      </article>
+
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="projects.html">View All Projects</a>
+    </div>
+  </section>
+
+  <!-- LEARNING -->
+  <section>
+    <h2>What I'm learning</h2>
+    <p class="lead">
+      Building a strong foundation by exploring different technologies
+      and applying concepts through practice.
+    </p>
+
+    <div class="grid gauto">
+
+      <article class="glass card">
+        <h3>HTML & CSS</h3>
+        <p>
+          Structuring web pages, styling layouts, creating responsive
+          designs and building user-friendly interfaces.
+        </p>
+        <a class="go" href="learning/html-and-css.html">Explore topics &rarr;</a>
+      </article>
+
+      <article class="glass card">
+        <h3>JavaScript</h3>
+        <p>
+          Understanding programming fundamentals, functions, DOM
+          manipulation, events and interactive web development.
+        </p>
+        <a class="go" href="learning/javascript.html">Explore topics &rarr;</a>
+      </article>
+
+      <article class="glass card">
+        <h3>Node & Express</h3>
+        <p>
+          Exploring server-side JavaScript, backend development,
+          routing and API creation.
+        </p>
+        <a class="go" href="learning/node-express.html">Explore topics &rarr;</a>
+      </article>
+
+      <article class="glass card">
+        <h3>React</h3>
+        <p>
+          Learning component-based development, JSX, props, state,
+          hooks and interactive user interfaces.
+        </p>
+        <a class="go" href="learning/react.html">Explore topics &rarr;</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- MY APPROACH -->
+  <section>
+    <h2>How I approach learning</h2>
+    <p class="lead">
+      My learning process focuses on understanding concepts and
+      gradually applying them.
+    </p>
+
+    <div class="grid gauto">
+
+      <article class="glass card">
+        <div class="num">01</div>
+        <h3>Understand</h3>
+        <p>
+          Start with the fundamentals and understand the purpose
+          behind each concept.
+        </p>
+      </article>
+
+      <article class="glass card">
+        <div class="num">02</div>
+        <h3>Practice</h3>
+        <p>
+          Strengthen understanding by writing code, solving problems
+          and experimenting with different approaches.
+        </p>
+      </article>
+
+      <article class="glass card">
+        <div class="num">03</div>
+        <h3>Build</h3>
+        <p>
+          Apply theoretical knowledge by developing projects and
+          practical applications.
+        </p>
+      </article>
+
+      <article class="glass card">
+        <div class="num">04</div>
+        <h3>Improve</h3>
+        <p>
+          Review my work, identify mistakes, debug issues and
+          continuously improve my solutions.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PORTFOLIO CONTENT -->
+  <section>
+    <h2>Explore the portfolio</h2>
+    <p class="lead">
+      Navigate through the different sections to explore my academic
+      background, technical development and work.
+    </p>
+
+    <div class="grid gauto">
+
+      <a class="glass card lift" href="about-me.html">
+        <h3>About Me</h3>
+        <p>My background, interests and learning goals.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="education.html">
+        <h3>Education</h3>
+        <p>My academic background, course and educational journey.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="skills.html">
+        <h3>Skills</h3>
+        <p>Programming languages, technologies, tools and core skills.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="projects.html">
+        <h3>Projects</h3>
+        <p>Explore my academic and practical projects.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="learning.html">
+        <h3>Learning</h3>
+        <p>My notes and progress in different web technologies.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="assignments.html">
+        <h3>Assignments</h3>
+        <p>Academic assignments and evaluation work.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="learning-journey.html">
+        <h3>Learning Journey</h3>
+        <p>A roadmap of my technical learning and development.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="software-engineering.html">
+        <h3>Software Engineering</h3>
+        <p>Coursework and concepts related to software engineering.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="certifications.html">
+        <h3>Certifications</h3>
+        <p>Certificates, workshops and achievements.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+      <a class="glass card lift" href="contact.html">
+        <h3>Contact</h3>
+        <p>Ways to connect and get in touch with me.</p>
+        <span class="go">Open page &rarr;</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CLOSING SECTION -->
+  <section class="glass blk">
+    <span class="eyebrow">The journey continues</span>
+    <h2>Learning today. Building for tomorrow.</h2>
+    <p>
+      Every new concept, challenge and project is an opportunity to
+      grow. I'm looking forward to exploring more technologies,
+      strengthening my technical foundation and creating solutions
+      through code.
+    </p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="learning-journey.html">View My Journey</a>
+      <a class="btn btn-soft" href="contact.html">Get in Touch</a>
+    </div>
+  </section>
+
+</div>
+</div>
+</main>
 
 <footer>
   <div class="wrap">
     <strong>Sahana Patil</strong>
     <p>Learning, building and solving problems with code.</p>
-    <ul class="foot-links"><li><a href="index.html">Home</a></li><li><a href="software-engineering.html">Software Eng.</a></li><li><a href="about-me.html">About Me</a></li><li><a href="education.html">Education</a></li><li><a href="learning.html">Learning</a></li><li><a href="assignments.html">Assignments</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="learning-journey.html">Journey</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul>
-    <p><a class="btn btn-soft btn-sm" href="index.html">Back to Home</a></p>
-    <p style="margin-top:14px">&copy; <span id="yr">2026</span> Sahana Patil. All rights reserved.</p>
+
+    <ul class="foot-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="software-engineering.html">Software Eng.</a></li>
+      <li><a href="about-me.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="assignments.html">Assignments</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="learning-journey.html">Journey</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <p>
+      <a class="btn btn-soft btn-sm" href="index.html">Back to Home</a>
+    </p>
+
+    <p style="margin-top:14px">
+      &copy; <span id="yr">2026</span> Sahana Patil. All rights reserved.
+    </p>
   </div>
 </footer>
 
 <script src="js/config.js"></script>
 <script src="js/site.js"></script>
+
 </body>
 </html>
