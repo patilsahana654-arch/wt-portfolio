@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,24 +14,217 @@
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="index.html">Sahana Patil</a>
       <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-      <ul class="menu" id="menu"><li><a class="top"href="index.html" data-p="home">Home</a></li><li><a class="top"href="software-engineering.html" data-p="software-engineering">Software Eng.</a></li><li><a class="top"href="about-me.html" data-p="about-me">About Me</a></li><li><a class="top"href="education.html" data-p="education">Education</a></li><li class="has-sub"><a class="top"href="learning.html" data-p="learning">Learning</a><button class="caret" aria-label="Show Learning pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="learning/html-and-css.html" data-p="learning/html-and-css">HTML & CSS</a></li><li><a href="learning/javascript.html" data-p="learning/javascript">JavaScript</a></li><li><a href="learning/node-express.html" data-p="learning/node-express">Node & Express</a></li><li><a href="learning/react.html" data-p="learning/react">React</a></li></ul></li><li class="has-sub"><a class="top"href="assignments.html" data-p="assignments">Assignments</a><button class="caret" aria-label="Show Assignments pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="assignments/evaluation1.html" data-p="assignments/evaluation1">Evaluation 1</a></li><li><a href="assignments/evaluation2.html" data-p="assignments/evaluation2">Evaluation 2</a></li><li><a href="assignments/evaluation3.html" data-p="assignments/evaluation3">Evaluation 3</a></li><li><a href="assignments/evaluation4.html" data-p="assignments/evaluation4">Evaluation 4</a></li></ul></li><li><a class="top active"href="skills.html" data-p="skills" aria-current="page">Skills</a></li><li class="has-sub"><a class="top"href="projects.html" data-p="projects">Projects</a><button class="caret" aria-label="Show Projects pages" aria-haspopup="true">&#9662;</button><ul class="sub"><li><a href="projects/banker.html" data-p="projects/banker">Banker's Algorithm Simulator</a></li><li><a href="projects/krishi-mitra.html" data-p="projects/krishi-mitra">Krishi Mitra</a></li><li><a href="projects/nextjs-supabase-auth.html" data-p="projects/nextjs-supabase-auth">Next.js & Supabase Auth</a></li><li><a href="projects/selenium-testing.html" data-p="projects/selenium-testing">Selenium Automation Testing</a></li></ul></li><li><a class="top"href="learning-journey.html" data-p="learning-journey">Journey</a></li><li><a class="top"href="certifications.html" data-p="certifications">Certifications</a></li><li><a class="top"href="contact.html" data-p="contact">Contact</a></li></ul>
+
+      <ul class="menu" id="menu">
+        <li><a class="top" href="index.html" data-p="home">Home</a></li>
+        <li><a class="top" href="software-engineering.html" data-p="software-engineering">Software Eng.</a></li>
+        <li><a class="top" href="about-me.html" data-p="about-me">About Me</a></li>
+        <li><a class="top" href="education.html" data-p="education">Education</a></li>
+
+        <li class="has-sub">
+          <a class="top" href="learning.html" data-p="learning">Learning</a>
+          <button class="caret" aria-label="Show Learning pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="learning/html-and-css.html" data-p="learning/html-and-css">HTML & CSS</a></li>
+            <li><a href="learning/javascript.html" data-p="learning/javascript">JavaScript</a></li>
+            <li><a href="learning/node-express.html" data-p="learning/node-express">Node & Express</a></li>
+            <li><a href="learning/react.html" data-p="learning/react">React</a></li>
+          </ul>
+        </li>
+
+        <li class="has-sub">
+          <a class="top" href="assignments.html" data-p="assignments">Assignments</a>
+          <button class="caret" aria-label="Show Assignments pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="assignments/evaluation1.html" data-p="assignments/evaluation1">Evaluation 1</a></li>
+            <li><a href="assignments/evaluation2.html" data-p="assignments/evaluation2">Evaluation 2</a></li>
+            <li><a href="assignments/evaluation3.html" data-p="assignments/evaluation3">Evaluation 3</a></li>
+            <li><a href="assignments/evaluation4.html" data-p="assignments/evaluation4">Evaluation 4</a></li>
+          </ul>
+        </li>
+
+        <li><a class="top active" href="skills.html" data-p="skills" aria-current="page">Skills</a></li>
+
+        <li class="has-sub">
+          <a class="top" href="projects.html" data-p="projects">Projects</a>
+          <button class="caret" aria-label="Show Projects pages" aria-haspopup="true">&#9662;</button>
+          <ul class="sub">
+            <li><a href="projects/banker.html" data-p="projects/banker">Banker's Algorithm Simulator</a></li>
+            <li><a href="projects/krishi-mitra.html" data-p="projects/krishi-mitra">Krishi Mitra</a></li>
+            <li><a href="projects/nextjs-supabase-auth.html" data-p="projects/nextjs-supabase-auth">Next.js & Supabase Auth</a></li>
+            <li><a href="projects/selenium-testing.html" data-p="projects/selenium-testing">Selenium Automation Testing</a></li>
+          </ul>
+        </li>
+
+        <li><a class="top" href="learning-journey.html" data-p="learning-journey">Journey</a></li>
+        <li><a class="top" href="certifications.html" data-p="certifications">Certifications</a></li>
+        <li><a class="top" href="contact.html" data-p="contact">Contact</a></li>
+      </ul>
     </nav>
   </div>
 </header>
 
-<main><div class="wrap" id="view"><div class="page"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span aria-current="page">Skills</span></nav><span class="eyebrow">Skills</span><h1>Technical Skills</h1><p class="lead">The languages, tools and ways of thinking I work with.</p><div class="grid gauto"><div class="glass blk lift" style="margin:0"><h3>Programming &amp; Web Development</h3><div class="tags"><span class="tag ">HTML</span><span class="tag ">CSS</span><span class="tag ">JavaScript</span><span class="tag ">Python</span><span class="tag ">Next.js</span></div></div><div class="glass blk lift" style="margin:0"><h3>Database &amp; Backend</h3><div class="tags"><span class="tag l">Supabase</span></div></div><div class="glass blk lift" style="margin:0"><h3>Testing &amp; Automation</h3><div class="tags"><span class="tag ">Selenium</span></div></div><div class="glass blk lift" style="margin:0"><h3>Tools</h3><div class="tags"><span class="tag l">Git</span><span class="tag l">GitHub</span></div></div><div class="glass blk lift" style="margin:0"><h3>Core Skills</h3><div class="tags"><span class="tag ">Problem-solving</span><span class="tag ">Logical thinking</span><span class="tag ">Algorithmic understanding</span></div></div></div></div></div></main>
+<main>
+<div class="wrap" id="view">
+<div class="page">
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="sep">/</span>
+  <span aria-current="page">Skills</span>
+</nav>
+
+<span class="eyebrow">Skills & Expertise</span>
+<h1>Technical Skills</h1>
+
+<p class="lead">
+  A growing collection of programming languages, development tools
+  and problem-solving skills gained through coursework and practical projects.
+</p>
+
+<div class="grid gauto">
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Programming Languages</h3>
+    <div class="tags">
+      <span class="tag">C</span>
+      <span class="tag">C++</span>
+      <span class="tag">Python</span>
+      <span class="tag">JavaScript</span>
+    </div>
+    <p>
+      Knowledge of programming fundamentals, data structures,
+      control statements, functions and object-oriented concepts.
+    </p>
+  </div>
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Web Development</h3>
+    <div class="tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">React</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Express.js</span>
+    </div>
+    <p>
+      Building responsive web pages and interactive applications
+      using frontend and backend technologies.
+    </p>
+  </div>
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Database & Backend</h3>
+    <div class="tags">
+      <span class="tag l">SQL</span>
+      <span class="tag l">Supabase</span>
+      <span class="tag l">SQLite</span>
+    </div>
+    <p>
+      Understanding database operations, data storage,
+      retrieval and backend application development.
+    </p>
+  </div>
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Data Structures & Algorithms</h3>
+    <div class="tags">
+      <span class="tag">Arrays</span>
+      <span class="tag">Linked Lists</span>
+      <span class="tag">Stacks & Queues</span>
+      <span class="tag">Trees</span>
+      <span class="tag">Searching</span>
+      <span class="tag">Sorting</span>
+      <span class="tag">Graph Algorithms</span>
+    </div>
+    <p>
+      Applying data structures and algorithms to solve computational
+      problems and improve program efficiency.
+    </p>
+  </div>
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Testing & Automation</h3>
+    <div class="tags">
+      <span class="tag">Selenium</span>
+      <span class="tag">Software Testing</span>
+      <span class="tag">Test Automation</span>
+    </div>
+    <p>
+      Understanding software testing concepts and browser
+      automation for checking application functionality.
+    </p>
+  </div>
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Development Tools</h3>
+    <div class="tags">
+      <span class="tag l">Visual Studio Code</span>
+      <span class="tag l">Git</span>
+      <span class="tag l">GitHub</span>
+      <span class="tag l">Supabase</span>
+    </div>
+    <p>
+      Using development environments and version control tools
+      to write, manage and organize project code.
+    </p>
+  </div>
+
+  <div class="glass blk lift" style="margin:0">
+    <h3>Core Skills</h3>
+    <div class="tags">
+      <span class="tag">Problem-solving</span>
+      <span class="tag">Logical Thinking</span>
+      <span class="tag">Analytical Thinking</span>
+      <span class="tag">Algorithmic Understanding</span>
+      <span class="tag">Debugging</span>
+      <span class="tag">Teamwork</span>
+    </div>
+    <p>
+      Approaching challenges logically, debugging programs
+      and working collaboratively to develop solutions.
+    </p>
+  </div>
+
+</div>
+
+</div>
+</div>
+</main>
 
 <footer>
   <div class="wrap">
     <strong>Sahana Patil</strong>
     <p>Learning, building and solving problems with code.</p>
-    <ul class="foot-links"><li><a href="index.html">Home</a></li><li><a href="software-engineering.html">Software Eng.</a></li><li><a href="about-me.html">About Me</a></li><li><a href="education.html">Education</a></li><li><a href="learning.html">Learning</a></li><li><a href="assignments.html">Assignments</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a href="learning-journey.html">Journey</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul>
-    <p><a class="btn btn-soft btn-sm" href="index.html">Back to Home</a></p>
-    <p style="margin-top:14px">&copy; <span id="yr">2026</span> Sahana Patil. All rights reserved.</p>
+
+    <ul class="foot-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="software-engineering.html">Software Eng.</a></li>
+      <li><a href="about-me.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="learning.html">Learning</a></li>
+      <li><a href="assignments.html">Assignments</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="learning-journey.html">Journey</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <p>
+      <a class="btn btn-soft btn-sm" href="index.html">Back to Home</a>
+    </p>
+
+    <p style="margin-top:14px">
+      &copy; <span id="yr">2026</span> Sahana Patil. All rights reserved.
+    </p>
   </div>
 </footer>
 
 <script src="js/config.js"></script>
 <script src="js/site.js"></script>
+
 </body>
 </html>
