@@ -70,59 +70,72 @@
 
       <span class="eyebrow">Assignments</span>
       <h1>Evaluation 4</h1>
-      <p class="lead">Academic work for evaluation 4. Fill in the placeholders with your own assignment.</p>
+      <p class="lead">Academic work for evaluation 4.</p>
 
-      <section class="blk glass">
-        <h3>Assignment title</h3>
-        <p><span class="ph">[Add assignment title]</span></p>
-      </section>
-
+    
       <section class="blk glass">
         <h3>Problem statement</h3>
-        <p><span class="ph">[Add problem statement]</span></p>
+        <p><span class="ph">State-driven React app using useState hooks for controlled inputs, cab category pricing (Mini, Sedan, SUV), positive duration validation, fare calculation, and a booking summary table</span></p>
       </section>
 
-      <section class="blk glass">
-        <h3>Objectives</h3>
-        <ul>
-          <li><span class="ph">[Add objective]</span></li>
-          <li><span class="ph">[Add objective]</span></li>
-        </ul>
-      </section>
-
-      <section class="blk glass">
-        <h3>Technologies used</h3>
-        <p><span class="ph">[Add technologies used]</span></p>
-      </section>
-
+    
+     
       <section class="blk glass">
         <h3>Implementation overview</h3>
-        <p><span class="ph">[Describe how you implemented it]</span></p>
-      </section>
+       <pre><code>import { useState } from "react";
 
-      <section class="blk glass">
-        <h3>Screenshots</h3>
-        <div class="shots">
-          <div class="shot">[Add screenshot 1]</div>
-          <div class="shot">[Add screenshot 2]</div>
-          <div class="shot">[Add screenshot 3]</div>
-        </div>
-      </section>
+const RATES = { Mini: 250, Sedan: 400, SUV: 600 };
 
-      <section class="blk glass">
-        <h3>Output / results</h3>
-        <p><span class="ph">[Add the output or results. None have been provided.]</span></p>
-        <div class="actions">
-          <span class="linkslot" data-link="eval4" data-label="Watch Demo" data-ph="Add demo recording link"></span>
-        </div>
-      </section>
+export default function App() {
+  const [riderName, setRiderName] = useState("");
+  const [cabType, setCabType] = useState("Mini");
+  const [days, setDays] = useState(1);
+  const [bookings, setBookings] = useState([]);
 
-      <section class="blk glass">
-        <h3>Learning outcomes</h3>
-        <ul>
-          <li><span class="ph">[Add learning outcome]</span></li>
-          <li><span class="ph">[Add learning outcome]</span></li>
-        </ul>
+  const estimatedFare = RATES[cabType] * Math.max(1, Number(days) || 1);
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const validDays = Math.max(1, Number(days));
+    if (!riderName.trim() || validDays < 1) return;
+    setBookings((prev) => [
+      ...prev,
+      { id: Date.now(), riderName: riderName.trim(), cabType, days: validDays, totalCharge: RATES[cabType] * validDays },
+    ]);
+    setRiderName("");
+    setDays(1);
+  }
+
+  return (
+    <main className="cab-app">
+      <h1>Cab Booking</h1>
+      <form onSubmit={handleSubmit}>
+        <input value={riderName} onChange={(e) => setRiderName(e.target.value)} placeholder="Rider name" required />
+        <select value={cabType} onChange={(e) => setCabType(e.target.value)}>
+          <option value="Mini">Mini (₹250/day)</option>
+          <option value="Sedan">Sedan (₹400/day)</option>
+          <option value="SUV">SUV (₹600/day)</option>
+        </select>
+        <input type="number" min={1} value={days} onChange={(e) => setDays(e.target.value)} required />
+        <strong>Estimated Fare: ₹{estimatedFare}</strong>
+        <button type="submit">Book Cab</button>
+      </form>
+
+      <table>
+        <tbody>
+          {bookings.map((b) => (
+            <tr key={b.id}>
+              <td>{b.riderName}</td>
+              <td>{b.cabType}</td>
+              <td>{b.days}</td>
+              <td>₹{b.totalCharge}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </main>
+  );
+}</code></pre>
       </section>
 
       <div class="actions">
