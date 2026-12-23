@@ -72,61 +72,60 @@
 <h1>Evaluation 1</h1>
 
 <p class="lead">
-  Academic work for evaluation 1. Fill in the placeholders with your own assignment.
+  Academic work for evaluation 1. 
 </p>
 
-<section class="blk glass">
-  <h3>Assignment title</h3>
-  <p><span class="ph">[Add assignment title]</span></p>
-</section>
+
 
 <section class="blk glass">
   <h3>Problem statement</h3>
-  <p><span class="ph">[Add problem statement]</span></p>
+  <p><span class="ph">Nominee cards with avatar badge, name, and live vote counter updated on every valid submission.Inputs for name, email, 10-digit phone number, contestant dropdown, plus Vote and Reset actions.Blocks duplicate emails using a case-insensitive Set check</span></p>
 </section>
 
+  
 <section class="blk glass">
-  <h3>Objectives</h3>
-  <ul>
-    <li><span class="ph">[Add objective]</span></li>
-    <li><span class="ph">[Add objective]</span></li>
-  </ul>
+  <h3>Implementation Code</h3>
+   <pre><code>const votes = {
+  "Candidate A": 0,
+  "Candidate B": 0,
+  "Candidate C": 0
+};
+
+const votedEmails = new Set();
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const name = nameInput.value.trim();
+  const emailKey = emailInput.value.trim().toLowerCase();
+  const phone = phoneInput.value.trim();
+  const choice = contestantSelect.value;
+
+  if (!name || !emailKey.includes("@") ||
+      !/^\d{10}$/.test(phone) || !choice) {
+    return showMessage(
+      "Please fill all fields with a valid email and 10-digit phone.",
+      "error"
+    );
+  }
+
+  if (votedEmails.has(emailKey)) {
+    return showMessage(
+      "Duplicate email detected — this voter has already voted.",
+      "error"
+    );
+  }
+
+  votedEmails.add(emailKey);
+  votes[choice] += 1;
+
+  renderCards();
+  showMessage(\`Vote recorded for \${choice}.\`, "success");
+
+  form.reset();
+});</code></pre>
 </section>
 
-<section class="blk glass">
-  <h3>Technologies used</h3>
-  <p><span class="ph">[Add technologies used]</span></p>
-</section>
-
-<section class="blk glass">
-  <h3>Implementation overview</h3>
-  <p><span class="ph">[Describe how you implemented it]</span></p>
-</section>
-
-<section class="blk glass">
-  <h3>Screenshots</h3>
-  <div class="shots">
-    <div class="shot">[Add screenshot 1]</div>
-    <div class="shot">[Add screenshot 2]</div>
-    <div class="shot">[Add screenshot 3]</div>
-  </div>
-</section>
-
-<section class="blk glass">
-  <h3>Output / results</h3>
-  <p><span class="ph">[Add the output or results. None have been provided.]</span></p>
-  <div class="actions">
-    <span class="linkslot" data-link="eval1" data-label="Watch Demo" data-ph="Add demo recording link"></span>
-  </div>
-</section>
-
-<section class="blk glass">
-  <h3>Learning outcomes</h3>
-  <ul>
-    <li><span class="ph">[Add learning outcome]</span></li>
-    <li><span class="ph">[Add learning outcome]</span></li>
-  </ul>
-</section>
 
 <div class="actions">
   <a class="btn btn-soft" href="../assignments.html">&larr; All assignments</a>
