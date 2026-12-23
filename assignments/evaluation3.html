@@ -72,58 +72,52 @@
       <h1>Evaluation 3</h1>
       <p class="lead">Academic work for evaluation 3. Fill in the placeholders with your own assignment.</p>
 
-      <section class="blk glass">
-        <h3>Assignment title</h3>
-        <p><span class="ph">[Add assignment title]</span></p>
-      </section>
+      
 
       <section class="blk glass">
         <h3>Problem statement</h3>
-        <p><span class="ph">[Add problem statement]</span></p>
+        <p><span class="ph">Type-safe record management demonstrating TypeScript interfaces, readonly identifiers, typed arrays, object destructuring, and immutable filtering helpers.</span></p>
       </section>
 
       <section class="blk glass">
-        <h3>Objectives</h3>
-        <ul>
-          <li><span class="ph">[Add objective]</span></li>
-          <li><span class="ph">[Add objective]</span></li>
-        </ul>
+        <h3>Implementation</h3>
+        <pre><code>interface DeliveryRecord {
+  readonly id: number;
+  customer: string;
+  item: string;
+  amount: number;
+}
+
+let records: DeliveryRecord[] = [
+  { id: 1, customer: "Aarav", item: "Veg Bowl", amount: 180 },
+  { id: 2, customer: "Diya", item: "Paneer Wrap", amount: 140 },
+];
+
+function addRecord(id: number, customer: string, item: string, amount: number): void {
+  records.push({ id, customer, item, amount });
+}
+
+function displayRecords(): void {
+  for (const { id, customer, item, amount } of records) {
+    console.log(`#${id} | ${customer} | ${item} | ₹${amount}`);
+  }
+}
+
+function searchByCustomer(query: string): DeliveryRecord[] {
+  const q = query.trim().toLowerCase();
+  return records.filter((r) => r.customer.toLowerCase().includes(q));
+}
+
+function deleteRecord(id: number): void {
+  records = records.filter((r) => r.id !== id);
+}
+
+addRecord(3, "Rohan", "Cold Coffee", 110);
+displayRecords();
+deleteRecord(2);
+console.log(`After deleting #2: ${records.length} record(s) remaining`);</code></pre>
       </section>
 
-      <section class="blk glass">
-        <h3>Technologies used</h3>
-        <p><span class="ph">[Add technologies used]</span></p>
-      </section>
-
-      <section class="blk glass">
-        <h3>Implementation overview</h3>
-        <p><span class="ph">[Describe how you implemented it]</span></p>
-      </section>
-
-      <section class="blk glass">
-        <h3>Screenshots</h3>
-        <div class="shots">
-          <div class="shot">[Add screenshot 1]</div>
-          <div class="shot">[Add screenshot 2]</div>
-          <div class="shot">[Add screenshot 3]</div>
-        </div>
-      </section>
-
-      <section class="blk glass">
-        <h3>Output / results</h3>
-        <p><span class="ph">[Add the output or results. None have been provided.]</span></p>
-        <div class="actions">
-          <span class="linkslot" data-link="eval3" data-label="Watch Demo" data-ph="Add demo recording link"></span>
-        </div>
-      </section>
-
-      <section class="blk glass">
-        <h3>Learning outcomes</h3>
-        <ul>
-          <li><span class="ph">[Add learning outcome]</span></li>
-          <li><span class="ph">[Add learning outcome]</span></li>
-        </ul>
-      </section>
 
       <div class="actions">
         <a class="btn btn-soft" href="../assignments.html">&larr; All assignments</a>
