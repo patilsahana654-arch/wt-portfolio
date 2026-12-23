@@ -70,61 +70,69 @@
 
       <span class="eyebrow">Assignments</span>
       <h1>Evaluation 2</h1>
-      <p class="lead">Academic work for evaluation 2. Fill in the placeholders with your own assignment.</p>
-
-      <section class="blk glass">
-        <h3>Assignment title</h3>
-        <p><span class="ph">[Add assignment title]</span></p>
-      </section>
+      <p class="lead">Academic work for evaluation 2.</p>
 
       <section class="blk glass">
         <h3>Problem statement</h3>
-        <p><span class="ph">[Add problem statement]</span></p>
+        <p><span class="ph">Express backend managing food orders with JSON middleware, auto-incremented order IDs, query-based search, and cancellation endpoints alongside a browser-served interface.</span></p>
       </section>
 
       <section class="blk glass">
-        <h3>Objectives</h3>
-        <ul>
-          <li><span class="ph">[Add objective]</span></li>
-          <li><span class="ph">[Add objective]</span></li>
-        </ul>
+        <h3>Implementation</h3>
+        <pre><code> const express = require("express");
+const app = express();
+app.use(express.json());
+
+let orders = [];
+let nextId = 1;
+
+app.get("/orders", (req, res) => {
+  res.json(orders);
+});
+
+app.get("/orders/search", (req, res) => {
+  const q = String(req.query.q || "").trim().toLowerCase();
+  const matches = orders.filter(
+    (o) =>
+      o.foodType.toLowerCase().includes(q) ||
+      o.customerName.toLowerCase().includes(q)
+  );
+  res.json(matches);
+});
+
+app.post("/orders", (req, res) => {
+  const { foodType, cost, customerName, quantity, deliveryAddress } = req.body;
+  if (!foodType || !(Number(cost) > 0) || !customerName) {
+    return res.status(400).json({ error: "foodType, positive cost, and customerName are required" });
+  }
+  const order = {
+    orderId: nextId++,
+    customerName: customerName.trim(),
+    foodType: foodType.trim(),
+    quantity: Number(quantity) || 1,
+    cost: Number(cost),
+    deliveryAddress: (deliveryAddress || "").trim(),
+    status: "Placed",
+  };
+  orders.push(order);
+  res.status(201).json(order);
+});
+
+app.delete("/orders/:id", (req, res) => {
+  const id = Number(req.params.id);
+  const before = orders.length;
+  orders = orders.filter((o) => o.orderId !== id);
+  if (orders.length === before) {
+    return res.status(404).json({ error: "Order not found" });
+  }
+  res.json({ deletedId: id });
+});
+
+app.listen(3000, () => console.log("Server listening on http://localhost:3000"));
+          </code></pre>
       </section>
 
-      <section class="blk glass">
-        <h3>Technologies used</h3>
-        <p><span class="ph">[Add technologies used]</span></p>
-      </section>
-
-      <section class="blk glass">
-        <h3>Implementation overview</h3>
-        <p><span class="ph">[Describe how you implemented it]</span></p>
-      </section>
-
-      <section class="blk glass">
-        <h3>Screenshots</h3>
-        <div class="shots">
-          <div class="shot">[Add screenshot 1]</div>
-          <div class="shot">[Add screenshot 2]</div>
-          <div class="shot">[Add screenshot 3]</div>
-        </div>
-      </section>
-
-      <section class="blk glass">
-        <h3>Output / results</h3>
-        <p><span class="ph">[Add the output or results. None have been provided.]</span></p>
-        <div class="actions">
-          <span class="linkslot" data-link="eval2" data-label="Watch Demo" data-ph="Add demo recording link"></span>
-        </div>
-      </section>
-
-      <section class="blk glass">
-        <h3>Learning outcomes</h3>
-        <ul>
-          <li><span class="ph">[Add learning outcome]</span></li>
-          <li><span class="ph">[Add learning outcome]</span></li>
-        </ul>
-      </section>
-
+      
       <div class="actions">
         <a class="btn btn-soft" href="../assignments.html">&larr; All assignments</a>
         <a class="btn btn-soft" href="../assignments/evaluation1.html">Previous</a>
