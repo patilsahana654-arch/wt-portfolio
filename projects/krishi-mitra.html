@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -70,52 +69,212 @@
 
       <span class="eyebrow">Project 01</span>
       <h1>Krishi Mitra</h1>
-      <p class="lead">An academic software project named Krishi Mitra.</p>
+      <p class="lead">A Smart Farmers' Assistance Platform – Your Trusted Companion in Agriculture.</p>
 
       <section class="blk glass">
         <h3>Project overview</h3>
-        <p>An academic software project named Krishi Mitra.</p>
-        <p><span class="ph">[Add a short description of what Krishi Mitra does]</span></p>
+        <p>
+          Krishi Mitra is a web-based agricultural assistance platform designed
+          to provide farmers with essential agricultural information in one
+          place. Initially focusing on the Hubli-Dharwad region, the platform
+          brings together market prices, crop cultivation guidance, government
+          schemes and weather updates through a simple and mobile-friendly
+          interface.
+        </p>
+        <p>
+          The platform supports both Kannada and English, making agricultural
+          information more accessible to farmers in their preferred language.
+          It aims to reduce the difficulty of collecting information from
+          multiple websites and sources.
+        </p>
       </section>
 
       <section class="blk glass">
         <h3>Problem statement</h3>
-        <p><span class="ph">[Add the problem Krishi Mitra addresses]</span></p>
+        <p>
+          Farmers often need to access different websites and platforms to
+          obtain agricultural information such as APMC market prices, crop-care
+          guidance, government schemes and weather updates. Since this
+          information is scattered across multiple sources, finding relevant
+          and updated information can be time-consuming and inconvenient.
+        </p>
+        <p>
+          Krishi Mitra addresses this problem by providing a centralized
+          platform where farmers can conveniently access these essential
+          agricultural services.
+        </p>
       </section>
 
       <section class="blk glass">
         <h3>Objectives</h3>
         <ul>
-          <li><span class="ph">[Add objective]</span></li>
-          <li><span class="ph">[Add objective]</span></li>
+          <li>Provide a centralized platform for essential agricultural information.</li>
+          <li>Help farmers search and compare available APMC commodity prices.</li>
+          <li>Provide organized crop cultivation and crop-care guidance.</li>
+          <li>Improve awareness of government schemes, eligibility and application procedures.</li>
+          <li>Display location-based weather information and alerts.</li>
+          <li>Develop a simple, responsive and bilingual interface supporting Kannada and English.</li>
         </ul>
       </section>
 
       <section class="blk glass">
         <h3>Main functionality</h3>
-        <p><span class="ph">[Add detailed functionality. The exact features have not been provided.]</span></p>
+        <p>
+          Krishi Mitra consists of four major modules that provide different
+          categories of agricultural information.
+        </p>
+
+        <h4>01. APMC Price Discovery</h4>
+        <p>
+          Helps farmers find and compare agricultural commodity prices across
+          different APMC markets.
+        </p>
         <ul>
-          <li><span class="ph">[Add feature]</span></li>
-          <li><span class="ph">[Add feature]</span></li>
+          <li>Search agricultural commodities by name.</li>
+          <li>Display minimum, maximum and modal market prices wherever available.</li>
+          <li>Compare commodity prices across different markets.</li>
+          <li>Display the latest price update date.</li>
+          <li>Visualize historical price trends using charts wherever data is available.</li>
         </ul>
+
+        <h4>02. Crop Advisory System</h4>
+        <p>
+          Provides crop-wise cultivation and crop-care information to help
+          farmers make informed farming decisions.
+        </p>
+        <ul>
+          <li>Provide crop cultivation guides.</li>
+          <li>Display soil preparation and fertilizer information.</li>
+          <li>Provide irrigation guidance.</li>
+          <li>Display common crop diseases and pests.</li>
+          <li>Suggest preventive measures and seasonal recommendations.</li>
+        </ul>
+
+        <h4>03. Government Schemes Portal</h4>
+        <p>
+          Helps farmers discover agricultural government schemes and
+          understand their application requirements.
+        </p>
+        <ul>
+          <li>Display available agricultural government schemes.</li>
+          <li>Provide scheme descriptions and eligibility criteria.</li>
+          <li>List required documents.</li>
+          <li>Explain application procedures.</li>
+          <li>Provide official government application links wherever available.</li>
+        </ul>
+
+        <h4>04. Weather Forecasting and Alerts</h4>
+        <p>
+          Provides location-based weather information to help farmers plan
+          their agricultural activities.
+        </p>
+        <ul>
+          <li>Display current weather conditions.</li>
+          <li>Show temperature, humidity and rainfall forecasts.</li>
+          <li>Provide multi-day weather predictions.</li>
+          <li>Display relevant rainfall and extreme-weather alerts when available.</li>
+        </ul>
+
+        <p>
+          <strong>Additional features:</strong> Kannada-English language
+          switching and guest access to the available modules without
+          compulsory registration or login.
+        </p>
+      </section>
+
+      <section class="blk glass">
+        <h3>System architecture</h3>
+        <p>
+          Krishi Mitra follows a three-tier Client-Server Architecture.
+          The system is divided into three layers, with each layer handling
+          a specific responsibility.
+        </p>
+
+        <h4>01. Presentation Layer</h4>
+        <p>
+          Contains the frontend interface developed using HTML, CSS and
+          JavaScript. It allows farmers to interact with the platform,
+          navigate between modules and view agricultural information.
+        </p>
+
+        <h4>02. Application Layer</h4>
+        <p>
+          Uses Node.js and Express.js to handle server requests, application
+          logic, validation, authentication and communication between the
+          frontend, database and external services.
+        </p>
+
+        <h4>03. Data Layer</h4>
+        <p>
+          Uses MySQL to store application information such as crops, pests,
+          schemes, documents, users and roles. External services provide
+          agricultural market prices and weather information.
+        </p>
+
+        <p>
+          <strong>Architecture flow:</strong><br>
+          Farmer → Web Browser → Presentation Layer → Application Layer
+          → Database / External APIs → Application Layer → Presentation
+          Layer → Farmer.
+        </p>
       </section>
 
       <section class="blk glass">
         <h3>Technologies used</h3>
-        <p><span class="ph">[Add technologies used]</span></p>
+        <ul>
+          <li><strong>HTML5:</strong> Structures the website pages.</li>
+          <li><strong>CSS3:</strong> Designs and styles the user interface.</li>
+          <li><strong>JavaScript:</strong> Implements interactive website features.</li>
+          <li><strong>Node.js:</strong> Provides the server-side runtime environment.</li>
+          <li><strong>Express.js:</strong> Handles server requests and REST APIs.</li>
+          <li><strong>MySQL:</strong> Stores application-related information.</li>
+          <li><strong>Google Sheets / AGMARKNET data:</strong> Sources for agricultural commodity price information.</li>
+          <li><strong>Open-Meteo:</strong> Provides weather information and forecasts.</li>
+          <li><strong>Chart.js:</strong> Visualizes historical market-price trends.</li>
+          <li><strong>Selenium WebDriver:</strong> Automates browser-based testing.</li>
+          <li><strong>Git and GitHub:</strong> Manage and track source-code changes.</li>
+          <li><strong>Visual Studio Code:</strong> Used for development and debugging.</li>
+        </ul>
+      </section>
+
+      <section class="blk glass">
+        <h3>Testing and implementation</h3>
+        <p>
+          Selenium WebDriver was used to automate browser-based testing
+          of the Krishi Mitra application. Test cases covered homepage
+          navigation, commodity searching, partial searches, invalid
+          searches and keyboard-based search operations.
+        </p>
+        <p>
+          The documented testing results include successful execution
+          of the commodity search test cases. Automated testing helps
+          verify the application's functionality and identify issues
+          that need correction.
+        </p>
       </section>
 
       <section class="blk glass">
         <h3>Screenshots</h3>
+        <p>
+          The following section can showcase the actual application
+          interface, including its main modules and testing evidence.
+        </p>
         <div class="shots">
-          <div class="shot">[Add screenshot 1]</div>
-          <div class="shot">[Add screenshot 2]</div>
-          <div class="shot">[Add screenshot 3]</div>
+          <div class="shot">[Add Krishi Mitra Homepage Screenshot]</div>
+          <div class="shot">[Add APMC Price Discovery Screenshot]</div>
+          <div class="shot">[Add Crop Advisory Screenshot]</div>
+          <div class="shot">[Add Government Schemes Screenshot]</div>
+          <div class="shot">[Add Weather Module Screenshot]</div>
+          <div class="shot">[Add Selenium Testing Screenshot]</div>
         </div>
       </section>
 
       <section class="blk glass">
         <h3>GitHub repository</h3>
+        <p>
+          Explore the source code and development of the Krishi Mitra
+          project.
+        </p>
         <div class="actions">
           <span class="linkslot" data-link="krishi" data-label="View Repository" data-ph="Add GitHub repository link"></span>
         </div>
@@ -124,8 +283,14 @@
       <section class="blk glass">
         <h3>Learning outcomes</h3>
         <ul>
-          <li><span class="ph">[Add learning outcome]</span></li>
-          <li><span class="ph">[Add learning outcome]</span></li>
+          <li>Learned to identify and document functional and non-functional requirements.</li>
+          <li>Understood Agile Scrum, sprint planning, story points and acceptance criteria.</li>
+          <li>Gained experience in designing software models and system architecture.</li>
+          <li>Understood the working of a three-tier Client-Server Architecture.</li>
+          <li>Learned to integrate backend services, databases and external APIs.</li>
+          <li>Gained practical experience in designing and executing test cases using Selenium WebDriver.</li>
+          <li>Understood the importance of identifying defects and improving software reliability.</li>
+          <li>Improved teamwork, documentation and software development skills.</li>
         </ul>
       </section>
 
